@@ -3,13 +3,6 @@
 **Callirhoe** is a calendar application written in Python that creates high quality calendars in vector (pdf) or raster (png) formats using the [Cairo](http://www.cairographics.org/) graphics library. It is a _programming environment_  where each calendar template is valid
 Python code, giving the user ultimate flexibility. A high-level [library](http://wiki.callirhoe.googlecode.com/git/epydoc/index.html) for calendar rendering is provided, as well as a powerful command-line client.
 
-<a href='Hidden comment: 
-<font color="red">transition svn→git in progress -- some links may be dead
-
-Unknown end tag for &lt;/font&gt;
-
-
-'></a>
 **latest version is 0.4.1**:
 Download [callirhoe-0.4.1.7z](http://wiki.callirhoe.googlecode.com/git/releases/callirhoe-0.4.1.7z) or [clone it](https://code.google.com/p/callirhoe/source) with git. Arch linux users, see [AUR](https://aur.archlinux.org/packages/callirhoe/).
 
