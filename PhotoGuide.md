@@ -1,7 +1,4 @@
-<a href='Hidden comment: 
-===<font color="red">Note: this tutorial is currently incomplete (WIP)</font>===
-'></a>
-
+# Photo Guide
 For this tutorial we'll be using 3 flickr photos by [dexxus](https://www.flickr.com/photos/dexxus).
 Let us first thank dexxus for these
 amazing photos (btw, some of his photos are used in Linux Mint backgrounds).
