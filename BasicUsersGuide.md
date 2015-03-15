@@ -8,7 +8,7 @@ So let's start by taking a look at the default calendar generated:
 `$ callirhoe default.pdf`
 
 Click on [this link](http://wiki.callirhoe.googlecode.com/git/images/basic/default.pdf) to get the generated file, here is a screenshot of it:
-![http://wiki.callirhoe.googlecode.com/git/images/basic/default-pdf.png](http://wiki.callirhoe.googlecode.com/git/images/basic/default-pdf.png)
+![https://raw.githubusercontent.com/geotz/callirhoe.wiki/master/images/basic/default-pdf.png](https://raw.githubusercontent.com/geotz/callirhoe.wiki/master/images/basic/default-pdf.png)
 
 Same as above, but in landscape mode (3x4). To me, it looks better, for printing. But for screen viewing, you will have to rotate the page in your pdf viewer.
 
