@@ -1,18 +1,18 @@
 ### pdf calendar creator, pdf calendar maker, photo calendar maker ###
 
 **Callirhoe** is a calendar application written in Python that creates high quality calendars in vector (pdf) or raster (png) formats using the [Cairo](http://www.cairographics.org/) graphics library. It is a _programming environment_  where each calendar template is valid
-Python code, giving the user ultimate flexibility. A high-level [library](http://wiki.callirhoe.googlecode.com/git/epydoc/index.html) for calendar rendering is provided, as well as a powerful command-line client.
+Python code, giving the user ultimate flexibility. A high-level [library](https://raw.githubusercontent.com/wiki/geotz/callirhoe/epydoc/index.html) for calendar rendering is provided, as well as a powerful command-line client.
 
 **latest version is 0.4.1**:
-Download [callirhoe-0.4.1.7z](http://wiki.callirhoe.googlecode.com/git/releases/callirhoe-0.4.1.7z) or [clone it](https://code.google.com/p/callirhoe/source) with git. Arch linux users, see [AUR](https://aur.archlinux.org/packages/callirhoe/).
+Download [callirhoe-0.4.1.7z](https://raw.githubusercontent.com/wiki/geotz/callirhoe/releases/callirhoe-0.4.1.7z) or [clone it](https://github.com/geotz/callirhoe/) with git. Arch linux users, see [AUR](https://aur.archlinux.org/packages/callirhoe/).
 
-| [![](http://wiki.callirhoe.googlecode.com/git/images/shot0.png)](https://code.google.com/p/callirhoe/wiki/DownloadableCalendars) | ![![](http://wiki.callirhoe.googlecode.com/git/images/shot1.png)](http://wiki.callirhoe.googlecode.com/git/images/ubuntuphotos.jpg) | [![](http://wiki.callirhoe.googlecode.com/git/images/shot2.png)](https://code.google.com/p/callirhoe/wiki/DownloadableCalendars) |
+| [![](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/shot0.png)](DownloadableCalendars.md) | ![![](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/shot1.png)](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/ubuntuphotos.jpg) | [![](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/shot2.png)](DownloadableCalendars.md) |
 |:---------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------|
 
 **Current features**
   * high quality vector graphics with alpha (translucency) support
   * pdf (vector) or png (raster) output
-  * impressive [photo calendars](http://wiki.callirhoe.googlecode.com/git/images/ubuntuphotos.jpg) with translucent overlays, partial list of features:
+  * impressive [photo calendars](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/ubuntuphotos.jpg) with translucent overlays, partial list of features:
     * **optimal** calendar placement with **minimal-entropy overlap**! (see [tutorial](PhotoGuide.md))
     * maximal-entropy cropping (aka **smart-crop**) then minimal-entropy overlay also supported ;)
     * multi-threaded operation for efficiently handling large photo collections...
@@ -22,7 +22,7 @@ Download [callirhoe-0.4.1.7z](http://wiki.callirhoe.googlecode.com/git/releases/
     * Catholic & Orthodox Easter based holidays, Greek name days
   * multiple languages (Greek, English, French, German, Turkish, ...)
   * complete programming environment:
-    * [fully documented](http://wiki.callirhoe.googlecode.com/git/epydoc/index.html) code (epydoc)
+    * [fully documented](https://raw.githubusercontent.com/wiki/geotz/callirhoe/epydoc/index.html) code (epydoc)
     * multiple layouts (tiles, bars, sparse, weekly, monthly, annual, bi-annual...)
     * fully customizable (colors, fonts, etc.)
 
@@ -37,19 +37,19 @@ You're **more than welcome** to send me styles, color themes, translations...
   * **[pre-generated pdf](DownloadableCalendars.md)** calendars in a variety of styles to download
   * [more examples](#Examples.md) (command-line)
 
-|![http://wiki.callirhoe.googlecode.com/git/images/mat1.png](http://wiki.callirhoe.googlecode.com/git/images/mat1.png)|asymmetric boxes, with shadows|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/mat1.png](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/mat1.png)|asymmetric boxes, with shadows|
 |:--------------------------------------------------------------------------------------------------------------------|:-----------------------------|
-|![http://wiki.callirhoe.googlecode.com/git/images/mat2.png](http://wiki.callirhoe.googlecode.com/git/images/mat2.png)|more colorful, sloppy, but symmetric (note the empty lines); also, font rotation sucks a little  due to hinting and low res; in higher res, or in pdf, it looks as it should ;)|
-|![http://wiki.callirhoe.googlecode.com/git/images/mat3.png](http://wiki.callirhoe.googlecode.com/git/images/mat3.png)|no colors, neither shadows, asymmetric|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/mat2.png](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/mat2.png)|more colorful, sloppy, but symmetric (note the empty lines); also, font rotation sucks a little  due to hinting and low res; in higher res, or in pdf, it looks as it should ;)|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/mat3.png](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/mat3.png)|no colors, neither shadows, asymmetric|
 
-|![http://wiki.callirhoe.googlecode.com/git/images/bar1.png](http://wiki.callirhoe.googlecode.com/git/images/bar1.png)|![http://wiki.callirhoe.googlecode.com/git/images/bar2.png](http://wiki.callirhoe.googlecode.com/git/images/bar2.png)|![http://wiki.callirhoe.googlecode.com/git/images/bar3.png](http://wiki.callirhoe.googlecode.com/git/images/bar3.png)|![http://wiki.callirhoe.googlecode.com/git/images/bar4.png](http://wiki.callirhoe.googlecode.com/git/images/bar4.png)|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/bar1.png](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/bar1.png)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/bar2.png](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/bar2.png)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/bar3.png](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/bar3.png)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/bar4.png](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/bar4.png)|
 |:--------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------|
 |asymmetric|symmetric|asymmetric, bw|sparse|
 
 ### And some [ImageMagick](http://www.imagemagick.org/) post-processing ###
 ...for those who prefer it old-school ;)
 
-|![http://wiki.callirhoe.googlecode.com/git/images/bar1f.png](http://wiki.callirhoe.googlecode.com/git/images/bar1f.png)|![http://wiki.callirhoe.googlecode.com/git/images/mat1f.png](http://wiki.callirhoe.googlecode.com/git/images/mat1f.png)|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/bar1f.png](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/bar1f.png)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/mat1f.png](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/mat1f.png)|
 |:----------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------|
 
 ## Examples ##
