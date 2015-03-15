@@ -7,7 +7,7 @@ Let us first thank dexxus for these
 amazing photos (btw, some of his photos are used in Linux Mint backgrounds).
 
 Here's how the original photos look like:
-|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/orig/gunn.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/orig/gunn.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/orig/nostalgia.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/orig/nostalgia.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/orig/verdon.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/orig/verdon.jpg)|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/orig/gunn.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/orig/gunn.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/orig/nostalgia.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/orig/nostalgia.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/orig/verdon.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/orig/verdon.jpg)|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------|
 
 ## Basic usage ##
@@ -16,7 +16,7 @@ Let's see what happens when one simply runs CalMagick:
 `$ calmagick image.jpg`
 
 Here's what we obtain (`image_calmagick.jpg`):
-|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/year1/gunn.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/year1/gunn.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/year1/nostalgia.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/year1/nostalgia.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/year1/verdon.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/year1/verdon.jpg)|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/year1/gunn.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/year1/gunn.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/year1/nostalgia.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/year1/nostalgia.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/year1/verdon.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/year1/verdon.jpg)|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------|
 
 Whoops! Not quite what we had in mind! That's because CalMagick invokes callirhoe
@@ -27,7 +27,7 @@ We may choose center placement (`--placement`), which by default centers at 80% 
 
 `$ calmagick image.jpg --placement=center`
 
-|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/year2/gunn.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/year2/gunn.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/year2/nostalgia.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/year2/nostalgia.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/year2/verdon.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/year2/verdon.jpg)|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/year2/gunn.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/year2/gunn.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/year2/nostalgia.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/year2/nostalgia.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/year2/verdon.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/year2/verdon.jpg)|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------|
 
 However, CalMagick was designed with monthly calendars in mind. Usually, you want to have
@@ -36,7 +36,7 @@ parameters), i.e., month and year (or use 0 for current month/year).
 
 `$ calmagick image.jpg 0 0`
 
-|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/m1/gunn.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/m1/gunn.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/m1/nostalgia.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/m1/nostalgia.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/m1/verdon.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/m1/verdon.jpg)|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m1/gunn.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m1/gunn.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m1/nostalgia.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m1/nostalgia.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m1/verdon.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m1/verdon.jpg)|
 |:----------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------|
 
 ### Placement algorithm ###
@@ -50,14 +50,14 @@ Let's see what happens if we relax by a bigger factor, say 50% instead of 20%.
 
 `$ calmagick image.jpg 0 0 --relax=0.5`
 
-|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/m2/gunn.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/m2/gunn.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/m2/nostalgia.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/m2/nostalgia.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/m2/verdon.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/m2/verdon.jpg)|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m2/gunn.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m2/gunn.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m2/nostalgia.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m2/nostalgia.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m2/verdon.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m2/verdon.jpg)|
 |:----------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------|
 
 Or we may choose not to relax at all:
 
 `$ calmagick image.jpg 0 0 --relax=0`
 
-|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/m3/gunn.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/m3/gunn.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/m3/nostalgia.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/m3/nostalgia.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/m3/verdon.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/m3/verdon.jpg)|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m3/gunn.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m3/gunn.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m3/nostalgia.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m3/nostalgia.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m3/verdon.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m3/verdon.jpg)|
 |:----------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------|
 
 Note that still bigger rectangles are tried, if they happen to have the same (minimal) entropy.
@@ -66,7 +66,7 @@ For example, we declare a fixed size of exactly 20% of the image dimensions as f
 
 `$ calmagick image.jpg 0 0 --min-size=0.2 --max-size=0.2`
 
-|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/m4/gunn.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/m4/gunn.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/m4/nostalgia.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/m4/nostalgia.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/m4/verdon.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/m4/verdon.jpg)|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m4/gunn.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m4/gunn.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m4/nostalgia.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m4/nostalgia.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m4/verdon.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m4/verdon.jpg)|
 |:----------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------|
 
 ### Duality ###
@@ -75,7 +75,7 @@ will cover the rectangle with the most "informational content". Again, the same 
 
 `$ calmagick image.jpg 0 0 --placement=max`
 
-|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/m5/gunn.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/m5/gunn.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/m5/nostalgia.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/m5/nostalgia.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/m5/verdon.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/m5/verdon.jpg)|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m5/gunn.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m5/gunn.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m5/nostalgia.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m5/nostalgia.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m5/verdon.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/m5/verdon.jpg)|
 |:----------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------|
 
 I can't think of a reason why you would want to overlay calendars like this. However, entropy
@@ -87,7 +87,7 @@ Here's how we can smart-crop the input images at exactly 50% of their dimensions
 
 `$ calmagick image.jpg --placement=max --min-size=0.5 --max-size=0.5 --test=crop`
 
-|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/crop/gunn.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/crop/gunn.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/crop/nostalgia.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/crop/nostalgia.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/crop/verdon.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/crop/verdon.jpg)|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/crop/gunn.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/crop/gunn.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/crop/nostalgia.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/crop/nostalgia.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/crop/verdon.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/crop/verdon.jpg)|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------|
 
 Now you can overlay calendars on these cropped images, applying entropy minimization this time ;)
@@ -98,7 +98,7 @@ We can even see how the algorithm works internally!
 
 `$ calmagick image.jpg --test=quant`
 
-|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/v1/gunn.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/v1/gunn.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/v1/nostalgia.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/v1/nostalgia.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/v1/verdon.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/v1/verdon.jpg)|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/v1/gunn.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/v1/gunn.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/v1/nostalgia.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/v1/nostalgia.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/v1/verdon.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/v1/verdon.jpg)|
 |:----------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------|
 
 Thus, entropy minimization is like trying to find a big-dark (almost totally black) rectangle (shown as negative above).
@@ -118,7 +118,7 @@ Apart from `--brightness` and `--saturation` (`calmagick` arguments for convenie
 
 `$ calmagick image.jpg 0 0 --in-magick -blur 0x25` <sub>(right image below)</sub>
 
-|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/eff1/gunn.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/eff1/gunn.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/eff1/nostalgia.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/eff1/nostalgia.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/eff1/verdon.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/eff1/verdon.jpg)|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/eff1/gunn.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/eff1/gunn.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/eff1/nostalgia.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/eff1/nostalgia.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/eff1/verdon.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/eff1/verdon.jpg)|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------|
 
 ## Working with multiple images ##
@@ -129,7 +129,7 @@ starting from January 2015. We even ask for 2 threads (`-j`), in order to work o
 
 `$ calmagick '*.jpg' --range=1:0/2015 --outdir=multi -j 2`
 
-|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/multi/gunn.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/multi/gunn.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/multi/nostalgia.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/multi/nostalgia.jpg)|![http://wiki.callirhoe.googlecode.com/git/images/calmagick/multi/verdon.jpg](http://wiki.callirhoe.googlecode.com/git/images/calmagick/multi/verdon.jpg)|
+|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/multi/gunn.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/multi/gunn.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/multi/nostalgia.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/multi/nostalgia.jpg)|![https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/multi/verdon.jpg](https://raw.githubusercontent.com/wiki/geotz/callirhoe/images/calmagick/multi/verdon.jpg)|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------|
 
 ## Conclusion ##
